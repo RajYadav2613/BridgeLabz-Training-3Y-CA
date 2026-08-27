@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Q16 - URI Encoding</title>
+</head>
+<body>
+    <h1>URI Encoding Demonstration</h1>
+    <p>Original URL (with special characters): https://example.com/search?query=HTML & CSS</p>
+
+    <!-- Spaces are encoded as %20 and the & inside the value is encoded as %26 -->
+    <!-- so the browser treats it as one query value, not two separate parameters -->
+    <p>
+        Encoded link:
+        <a href="https://example.com/search?query=HTML%20%26%20CSS">
+            https://example.com/search?query=HTML%20%26%20CSS
+        </a>
+    </p>
+</body>
+</html>

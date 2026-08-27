@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Q19 - Form Security Attributes</title>
+</head>
+<body>
+    <h1>Secure Login Form</h1>
+    <!-- autocomplete="off" prevents the browser from storing/suggesting previously entered values -->
+    <form method="post" action="#" autocomplete="off">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <p>
+        Turning off autocomplete can improve security on shared or public computers,
+        because it prevents sensitive information like passwords from being saved
+        and suggested to the next person who uses the browser.
+    </p>
+</body>
+</html>

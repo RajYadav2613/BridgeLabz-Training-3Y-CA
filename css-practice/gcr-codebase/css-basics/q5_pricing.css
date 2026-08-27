@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f8fa;
+    color: #1f2933;
+}
+
+.page-title {
+    text-align: center;
+    padding: 1em 0;
+}
+
+.pricing-container {
+    display: flex;
+    align-items: stretch; /* keeps all plan boxes equal height */
+    justify-content: center;
+    gap: 1.5em;
+    padding: 1em 5% 3em;
+    flex-wrap: wrap;
+}
+
+.plan {
+    background-color: #ffffff;
+    border: 2px solid #e0e4e8;
+    border-radius: 12px;
+    padding: 2em 1.5em;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* Smooth transition for hover animation */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.plan:hover {
+    transform: scale(1.05);
+    background-color: #f0f4ff;
+}
+
+/* Highlight the most popular plan with a distinct border */
+.plan.popular {
+    border: 3px solid #ff8966;
+}
+
+.plan h2 {
+    margin-bottom: 0.5em;
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5em;
+    flex-grow: 1; /* pushes price/button down so all cards align at the bottom */
+    text-align: left;
+}
+
+.plan ul li {
+    padding: 0.4em 0;
+    border-bottom: 1px solid #eee;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+
+.price span {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #6b7280;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1f2933;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.7em 1.2em;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff8966;
+}

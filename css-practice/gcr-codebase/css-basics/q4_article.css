@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #fdfdfb;
+    color: #2b2b2b;
+    line-height: 1.7;
+}
+
+.article-header {
+    text-align: center;
+    padding: 2em 1em 1em;
+    border-bottom: 1px solid #ddd;
+}
+
+.article-header h1 {
+    margin-bottom: 0.3em;
+}
+
+.subheading {
+    color: #6b7280;
+    font-style: italic;
+}
+
+.article-body {
+    max-width: 700px;
+    margin: 2em auto;
+    padding: 0 1em;
+}
+
+/* Consistent spacing between paragraphs */
+.article-body p {
+    margin-bottom: 1.5em;
+}
+
+/* Style the first letter of each paragraph like a drop cap */
+.article-body p::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #b3541e;
+}
+
+/* Make the first line of each paragraph bold */
+.article-body p::first-line {
+    font-weight: bold;
+}
+
+/* Style highlighted keywords */
+mark {
+    background-color: #ffe4b3;
+    color: #2b2b2b;
+    padding: 0 0.2em;
+}
+
+/* Emphasize the blockquote with a left border and background */
+blockquote {
+    border-left: 4px solid #b3541e;
+    background-color: #fbeee2;
+    padding: 1em 1.5em;
+    font-style: italic;
+    margin: 1.5em 0;
+}

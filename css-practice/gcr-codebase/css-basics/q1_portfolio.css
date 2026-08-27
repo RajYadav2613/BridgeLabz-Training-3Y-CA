@@ -1,0 +1,82 @@
+/* Reset default spacing so the fixed header and full-height layout behave predictably */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    /* Body min-height uses vh unit to always fill the viewport */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f8;
+    color: #1f2933;
+}
+
+/* Header is fixed so it stays visible at the top while scrolling */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #1f2933;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    z-index: 10;
+}
+
+.name {
+    font-size: 1.5rem;
+}
+
+.site-header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 1.5em;
+    font-size: 1rem;
+}
+
+.site-header nav a:hover {
+    color: #ff8966;
+}
+
+main {
+    /* Push content below the fixed header (header height + a little breathing room) */
+    margin-top: 90px;
+    flex: 1;
+    padding: 2em 5%;
+}
+
+.bio {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-bottom: 1.5em;
+    border: 4px solid #ff8966;
+}
+
+.bio-text {
+    font-size: 1.1em;
+    line-height: 1.6em;
+}
+
+/* Footer sticks to the bottom using flexbox on the body (flex: 1 on main pushes it down) */
+.site-footer {
+    background-color: #1f2933;
+    color: #ffffff;
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.9rem;
+}

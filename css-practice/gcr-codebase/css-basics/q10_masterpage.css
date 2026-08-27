@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1f2933;
+}
+
+/* ---- Header: sticky navigation ---- */
+.site-header {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 6%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+}
+
+.site-header nav a {
+    margin-left: 1.5em;
+    text-decoration: none;
+    color: #1f2933;
+    font-weight: 500;
+}
+
+.site-header nav a:hover {
+    color: #ff8966;
+}
+
+/* ---- Hero section: large background image, relative positioning for centered text ---- */
+.hero {
+    position: relative;
+    height: 60vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-text {
+    position: relative;
+    max-width: 600px;
+    padding: 1em;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.4em;
+}
+
+/* ---- About section: two columns using flexbox ---- */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    padding: 4em 6%;
+    background-color: #f7f8fa;
+}
+
+.about-text,
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ---- Services section: three boxes in a row using grid ---- */
+.services {
+    padding: 4em 6%;
+    text-align: center;
+}
+
+.service-boxes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5em;
+    margin-top: 2em;
+}
+
+.service-box {
+    background-color: rgba(255, 137, 102, 0.1); /* rgba color usage */
+    border: 1px solid #ff8966;
+    border-radius: 10px;
+    padding: 1.5em;
+    outline: 1px solid transparent;
+    transition: outline-color 0.3s ease;
+}
+
+.service-box:hover {
+    outline-color: #ff8966;
+}
+
+/* ---- Contact section: simple centered form ---- */
+.contact {
+    background-color: #1f2933;
+    color: #ffffff;
+    padding: 4em 6%;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: 1.5em auto 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+    margin-bottom: 1em;
+    padding: 0.7em;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+}
+
+.contact button {
+    background-color: #ff8966;
+    color: #1f2933;
+    border: none;
+    padding: 0.8em;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ---- Footer: fixed positioning demo not needed here since footer flows naturally ---- */
+.site-footer {
+    background-color: #14202c;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.2em 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive: stack the about section and service boxes on small screens */
+@media (max-width: 600px) {
+    .about {
+        flex-direction: column;
+    }
+
+    .service-boxes {
+        grid-template-columns: 1fr;
+    }
+}

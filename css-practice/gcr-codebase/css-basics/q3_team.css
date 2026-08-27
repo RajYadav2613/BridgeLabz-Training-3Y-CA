@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #1f2933;
+}
+
+.page-title {
+    text-align: center;
+    padding: 1em 0;
+}
+
+/* Flexbox aligns the three cards in a single row */
+.team-container {
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    padding: 1em 5% 3em;
+    flex-wrap: wrap;
+}
+
+.card {
+    /* Box model: padding creates internal spacing, margin/gap create spacing between cards */
+    background-color: #ffffff;
+    padding: 1.5em;
+    border: 1px solid #d3d9df;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    width: 260px;
+    text-align: center;
+}
+
+.card h2 {
+    margin-bottom: 0.2em;
+}
+
+.card h3 {
+    color: #6b7280;
+    font-weight: 500;
+    margin-bottom: 0.8em;
+}
+
+/* Highlight the Team Lead card with a different background and border style */
+.card.lead {
+    background-color: #fff3e6;
+    border: 2px dashed #ff8966;
+}
+
+/* Responsive: switch to a single column below 600px screen width */
+@media (max-width: 600px) {
+    .team-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
